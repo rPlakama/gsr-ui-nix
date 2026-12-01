@@ -21,11 +21,11 @@
     "gpu-screen-recorder": {
       "flake": false,
       "locked": {
-        "lastModified": 1795891914,
-        "narHash": "sha256-9VuzhglpSmdZ47mEXvcan0QNv/jzM5+ow5v7CjXsTlA=",
+        "lastModified": 1796098782,
+        "narHash": "sha256-W3xBAztDEoOG09oyb8ikDVOdCznVDdVfYhykyi5ayNw=",
         "ref": "refs/heads/master",
-        "rev": "5703ebe2547c64328e8666d3556af23c64c4b23d",
-        "revCount": 1563,
+        "rev": "663efa8d52ec9c4914d521be82f67769a456fdc7",
+        "revCount": 1564,
         "type": "git",
         "url": "https://repo.dec05eba.com/gpu-screen-recorder"
       },
@@ -37,11 +37,11 @@
     "gpu-screen-recorder-notification": {
       "flake": false,
       "locked": {
-        "lastModified": 1795896120,
-        "narHash": "sha256-RLW1yhQ4OlT9IzFFwWU/mHAf7wo0LXSxy9SfAEFsWkc=",
+        "lastModified": 1796098821,
+        "narHash": "sha256-fBNZukGrJ8yOfVtFWNelYGFiL4mZlSNuEC7eu5mQiLo=",
         "ref": "refs/heads/master",
-        "rev": "635b83de235b2cca74b09495f2d800dc2aeca47e",
-        "revCount": 126,
+        "rev": "039792016770a501dff9028d8d30aae521c4dc69",
+        "revCount": 127,
         "submodules": true,
         "type": "git",
         "url": "https://repo.dec05eba.com/gpu-screen-recorder-notification"
@@ -55,11 +55,11 @@
     "gpu-screen-recorder-ui": {
       "flake": false,
       "locked": {
-        "lastModified": 1795896587,
-        "narHash": "sha256-w8Voy455+8mUJVH+E98YdNmhClFPUsk0SkJAeQ0Qspk=",
+        "lastModified": 1796098731,
+        "narHash": "sha256-OTWMMeCdc6GvpdRdj6TDyggL+zCMa24I3e4O0wNtfwA=",
         "ref": "refs/heads/master",
-        "rev": "10c0d90652532df52235ff87b1a76282c9f25cbb",
-        "revCount": 839,
+        "rev": "a37ddc3ef3bf8a99b139a7534581d56c33b87ec5",
+        "revCount": 846,
         "submodules": true,
         "type": "git",
         "url": "https://repo.dec05eba.com/gpu-screen-recorder-ui"
