@@ -34,6 +34,7 @@
   libxkbcommon,
   gsettings-desktop-schemas,
   libva,
+  ffmpeg,
   wrapperDir ? "/run/wrappers/bin",
 }:
 pkgs.stdenv.mkDerivation (finalAttrs: {
@@ -73,6 +74,7 @@ pkgs.stdenv.mkDerivation (finalAttrs: {
     wayland-scanner
     libcap
     libva
+    ffmpeg
   ];
 
   preFixup =
