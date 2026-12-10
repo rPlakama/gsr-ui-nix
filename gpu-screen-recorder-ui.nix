@@ -43,6 +43,12 @@ pkgs.stdenv.mkDerivation (finalAttrs: {
 
   inherit src;
 
+  # gsr-global-hotkeys is the source of a setcap security wrapper in module.nix.
+  # wrapGAppsHook3 would turn it (and every other executable in $out/bin) into a
+  # bash script, which NixOS now rejects (ensure-wrapper-integrity requires ELF
+  # sources). Wrap only gsr-ui explicitly below instead.
+  dontWrapGApps = true;
+
   nativeBuildInputs = [
     pkg-config
     wrapGAppsHook3
@@ -84,7 +90,10 @@ pkgs.stdenv.mkDerivation (finalAttrs: {
       };
     in
     ''
-      wrapProgram "$out/bin/gsr-ui" \
+      # wrapGApp = wrapProgram + the hook's gappsWrapperArgs (GSettings/GIO env).
+      # dontWrapGApps disables the hook's blanket wrapping but still populates
+      # gappsWrapperArgs, so gsr-ui keeps the env without wrapping other binaries.
+      wrapGApp "$out/bin/gsr-ui" \
         --prefix PATH : ${wrapperDir} \
         --suffix PATH : ${
           lib.makeBinPath [

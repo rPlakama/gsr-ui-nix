@@ -64,6 +64,22 @@
           };
         };
 
+        # security.wrappers (e.g. gsr-global-hotkeys in module.nix) reject
+        # script sources: the source must be a real ELF. Guard against
+        # wrapGAppsHook3 wrapping the binaries again.
+        checks.security-wrapper-sources-are-elf =
+          pkgs.runCommandLocal "gsr-elf-sources" { } ''
+            for name in gsr-global-hotkeys gsr-ui-cli gsr-wayland-bridge gsr-game-tracker; do
+              read -r -n 4 magic < "${
+                self.packages.${system}.gpu-screen-recorder-ui
+              }/bin/$name"
+              if [ "$magic" != "$(printf '\x7fELF')" ]; then
+                echo "$name is not an ELF; cannot be used as a security wrapper source" >&2
+                exit 1
+              fi
+            done
+            touch $out
+          '';
       }
     )
     // {
