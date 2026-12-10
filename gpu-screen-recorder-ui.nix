@@ -32,7 +32,6 @@
   wayland-scanner,
   wrapGAppsHook3,
   libxkbcommon,
-  ffmpeg,
   gsettings-desktop-schemas,
   wrapperDir ? "/run/wrappers/bin",
 }:
@@ -72,7 +71,6 @@ pkgs.stdenv.mkDerivation (finalAttrs: {
     dbus
     wayland-scanner
     libcap
-    ffmpeg
   ];
 
   preFixup =
