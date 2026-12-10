@@ -33,6 +33,7 @@
   wrapGAppsHook3,
   libxkbcommon,
   gsettings-desktop-schemas,
+  libva,
   wrapperDir ? "/run/wrappers/bin",
 }:
 pkgs.stdenv.mkDerivation (finalAttrs: {
@@ -71,6 +72,7 @@ pkgs.stdenv.mkDerivation (finalAttrs: {
     dbus
     wayland-scanner
     libcap
+    libva
   ];
 
   preFixup =
