@@ -21,11 +21,11 @@
     "gpu-screen-recorder": {
       "flake": false,
       "locked": {
-        "lastModified": 1797466482,
-        "narHash": "sha256-mFBBFcGxNE3VPfKmfhZwI5J41OesOqIp/GJg3aZP6XY=",
+        "lastModified": 1797586374,
+        "narHash": "sha256-Cne3wDiuD+Oeca0vYREwUa+E3rnaMmxOL+ekYIfjPuk=",
         "ref": "refs/heads/master",
-        "rev": "5b19168738d7abeaf5fb3d76140e183c91eca4ea",
-        "revCount": 1573,
+        "rev": "bcb651e6c8e600f5dfdcbdcc6decf89958d83750",
+        "revCount": 1574,
         "type": "git",
         "url": "https://repo.dec05eba.com/gpu-screen-recorder"
       },
