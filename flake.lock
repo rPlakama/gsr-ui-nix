@@ -21,11 +21,11 @@
     "gpu-screen-recorder": {
       "flake": false,
       "locked": {
-        "lastModified": 1798537808,
-        "narHash": "sha256-W4pKQ90mRoAPA6wTpVN1p2/X6+awgvMWEzFehLXavec=",
+        "lastModified": 1798703175,
+        "narHash": "sha256-DI0b+nQTw3rdgll8i4AKMY551ek15wCjuufYLPJ23ps=",
         "ref": "refs/heads/master",
-        "rev": "a3dac661af1bb6a72506fb7a8d89fc850b6d1516",
-        "revCount": 1599,
+        "rev": "2e9172ccad41154fe100a7faaca253193f6fd0ce",
+        "revCount": 1601,
         "type": "git",
         "url": "https://repo.dec05eba.com/gpu-screen-recorder"
       },
@@ -55,11 +55,11 @@
     "gpu-screen-recorder-ui": {
       "flake": false,
       "locked": {
-        "lastModified": 1798492395,
-        "narHash": "sha256-DHcnW2xb1ig5WsgmJ+qZrggzsktbJexdIviOYcDoFs4=",
+        "lastModified": 1798665771,
+        "narHash": "sha256-6XbdOlGuXuvd7+5FDYRgkTV/1m+jAOuzle/mKJxPjnU=",
         "ref": "refs/heads/master",
-        "rev": "61ee7fce4030afb90ba31e489b92c4cf4fbfc088",
-        "revCount": 957,
+        "rev": "d739dab0bfac495f728b4e04a184564bc7cbdd08",
+        "revCount": 973,
         "submodules": true,
         "type": "git",
         "url": "https://repo.dec05eba.com/gpu-screen-recorder-ui"
@@ -72,11 +72,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798271609,
-        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
+        "lastModified": 1798585937,
+        "narHash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "08188e72276848880a783b2a36619fe3766f3173",
+        "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
         "type": "github"
       },
       "original": {
